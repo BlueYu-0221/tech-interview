@@ -1,5 +1,7 @@
 # Tech Interview
 
+基于 [Next.js](https://nextjs.org) + React + TypeScript + Tailwind CSS 构建，采用 SSR（服务端渲染）模式。
+
 ## 本地运行
 
 ```bash
