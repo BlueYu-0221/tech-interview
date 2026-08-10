@@ -1,0 +1,74 @@
+{
+  "limit": 10,
+  "where": null,
+  "select": [
+    "SKU",
+    "QTY",
+    "AssignedTracking",
+    "OrderNo"
+  ],
+  "rowCount": 10,
+  "rows": [
+    {
+      "SKU": "WL-PAS-ZSMPIN-30-30-1",
+      "QTY": 3,
+      "AssignedTracking": "Track 1",
+      "OrderNo": "PO-20251130-00072"
+    },
+    {
+      "SKU": "WL-PAS-ZSMPST-30-30-1",
+      "QTY": 1,
+      "AssignedTracking": "Track 1",
+      "OrderNo": "PO-20251130-00072"
+    },
+    {
+      "SKU": "NUBKIKP10",
+      "QTY": 1,
+      "AssignedTracking": "Track 1",
+      "OrderNo": "PO-20251130-00072"
+    },
+    {
+      "SKU": "GROOGKU10",
+      "QTY": 4,
+      "AssignedTracking": "Track 1",
+      "OrderNo": "PO-20251130-00072"
+    },
+    {
+      "SKU": "GROSTRC10",
+      "QTY": 6,
+      "AssignedTracking": "Track 1",
+      "OrderNo": "PO-20251130-00072"
+    },
+    {
+      "SKU": "GROWAFB10",
+      "QTY": 10,
+      "AssignedTracking": "Track 2",
+      "OrderNo": "PO-20251202-00046"
+    },
+    {
+      "SKU": "WLFLO015",
+      "QTY": 1,
+      "AssignedTracking": "Track 3",
+      "OrderNo": "PO-20251202-00046"
+    },
+    {
+      "SKU": "ENCBGBS30",
+      "QTY": 2,
+      "AssignedTracking": "Track 3",
+      "OrderNo": "PO-20251202-00046"
+    },
+    {
+      "SKU": "FLW0013",
+      "QTY": 2,
+      "AssignedTracking": "Track 3",
+      "OrderNo": "PO-20251202-00046"
+    },
+    {
+      "SKU": "FLW0012",
+      "QTY": 3,
+      "AssignedTracking": "Track 3",
+      "OrderNo": "PO-20251202-00046"
+    }
+  ],
+  "table": "order_items"
+}
